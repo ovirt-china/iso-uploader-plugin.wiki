@@ -1,4 +1,6 @@
-This page is here to expose a potential architecture of the plugin
+|:bulb: This page is here to expose a potential architecture of the plugin.|
+|---|
+
 
 UI Desgin
 =========
