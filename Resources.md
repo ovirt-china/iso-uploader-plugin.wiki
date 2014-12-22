@@ -1,3 +1,12 @@
 # Upload
 - [List of AngularJS Module to Upload Files](http://stackoverflow.com/a/20506037/1568937)
 - [Tutorial Video on egghead](https://egghead.io/lessons/angularjs-file-uploads)
+
+#Glance OpenStack
+- [Glance API](http://docs.openstack.org/developer/glance/glanceapi.html)
+- [oVirt Glance Integration](http://www.ovirt.org/Features/Glance_Integration)
+
+#Vdsm
+- [oVirt Official Wiki Category:Vdsm](http://www.ovirt.org/Category:Vdsm)
+- [Vdsm API](http://www.ovirt.org/Vdsm_API)
+- [VdsClient](http://www.ovirt.org/VdsClient)
