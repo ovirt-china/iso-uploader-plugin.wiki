@@ -6,6 +6,7 @@
 - [Glance API](http://docs.openstack.org/developer/glance/glanceapi.html)
 - [oVirt Glance Integration](http://www.ovirt.org/Features/Glance_Integration)
 - [Importing Glance Images as oVirt on Oved's blog](http://ovedou.blogspot.com/2014/03/importing-glance-images-as-ovirt.html)
+- [Presentation about Glance integration in oVirt](http://www.ovirt.org/images/1/13/Ovirt-2013-glance-integration-deep-dive.pdf)
 
 #Vdsm
 - [oVirt Official Wiki Category:Vdsm](http://www.ovirt.org/Category:Vdsm)
