@@ -12,3 +12,6 @@
 - [oVirt Official Wiki Category:Vdsm](http://www.ovirt.org/Category:Vdsm)
 - [Vdsm API](http://www.ovirt.org/Vdsm_API)
 - [VdsClient](http://www.ovirt.org/VdsClient)
+
+# Proxy Servlet
+- [Stackoverflow Question](http://stackoverflow.com/questions/16904414/code-to-get-a-java-servlet-to-act-as-a-proxy)
