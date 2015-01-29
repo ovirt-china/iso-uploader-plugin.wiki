@@ -18,3 +18,4 @@
 
 #Cross-Origin Resource Sharing
 - [HTML5 Tutorial](http://www.html5rocks.com/en/tutorials/cors/)
+- [The different solutions](https://jvaneyck.wordpress.com/2014/01/07/cross-domain-requests-in-javascript/)
