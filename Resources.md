@@ -15,3 +15,6 @@
 
 # Proxy Servlet
 - [Stackoverflow Question](http://stackoverflow.com/questions/16904414/code-to-get-a-java-servlet-to-act-as-a-proxy)
+
+#Cross-Origin Resource Sharing
+- [HTML5 Tutorial](http://www.html5rocks.com/en/tutorials/cors/)
