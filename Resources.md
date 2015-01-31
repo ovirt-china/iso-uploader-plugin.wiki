@@ -21,3 +21,4 @@
 - [The different solutions](https://jvaneyck.wordpress.com/2014/01/07/cross-domain-requests-in-javascript/)
 - [Filter Example #1](https://spring.io/guides/gs/rest-service-cors/)
 - [Filter Example #2](http://stackoverflow.com/questions/5406350/access-control-allow-origin-has-no-influence-in-rest-web-service)
+- [CORS-Filter](http://software.dzhuvinov.com/cors-filter.html)
