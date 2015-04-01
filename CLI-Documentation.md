@@ -41,7 +41,7 @@ Options
 | `--conf-file=PATH`                         | path to configuration file (default=/etc/ovirt- engine/isouploader.conf)                                   |
 | `--cert-file=/etc/pki/ovirt-engine/ca.pem` | The CA certificate used to validate the engine.(default=/etc/pki/ovirt-engine/ca.pem)                      |
 | `--insecure`                               | Do not make an attempt to verify the engine.                                                               |
-| `-v, --verbose`                            |                                                                                                            |
+| `-v, --verbose`                            | Provide additional details during the execution                                                                                                            |
 | `-f, --force`                              | replace like named files on the target file server (default=off)                                           |
 
 Configuration
