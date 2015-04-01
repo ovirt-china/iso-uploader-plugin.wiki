@@ -23,6 +23,12 @@ List
 
 `ovirt-iso-uploader [options] list`
 
+```
+ovirt-iso-uploader list
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+ERROR: There are no ISO storage domains.
+```
+
 Upload
 ------
 
