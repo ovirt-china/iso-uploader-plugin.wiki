@@ -3,7 +3,7 @@
 Introduction
 ============
 
-The ISO uploader can be used to list ISO storage domains and upload files to storage domains. The upload operation supports multiple files (separated by spaces) and wildcarding.
+The ISO uploader can be used to list ISO storage domains and upload files to storage domains.
 
 USAGE
 =====
@@ -13,10 +13,10 @@ USAGE
 Available actions:
 ==================
 
-| Actions | Description |
-|---------|-------------|
-| list    |             |
-| upload  |             |
+| Actions | Description                                  |
+|---------|----------------------------------------------|
+| list    | List all the ISO storage domains             |
+| upload  | Upload ISO files to the ISO storage domains  |
 
 List
 ----
@@ -27,6 +27,7 @@ Upload
 ------
 
 `ovirt-iso-uploader [options] upload FILE [FILE]...[FILE]`
+ The upload operation supports multiple files (separated by spaces) and wildcarding.
 
 Options
 =======
