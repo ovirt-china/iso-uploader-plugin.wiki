@@ -29,6 +29,13 @@ Please provide the REST API password for the admin@internal oVirt Engine user (C
 ERROR: There are no ISO storage domains.
 ```
 
+```
+ovirt-iso-uploader list
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+ISO Storage Domain Name   | Datacenter                | ISO Domain Status
+ISO_DOMAIN                | Default                   | active
+```
+
 Upload
 ------
 
