@@ -42,6 +42,34 @@ Upload
 `ovirt-iso-uploader [options] upload FILE [FILE]...[FILE]`
  The upload operation supports multiple files (separated by spaces) and wildcarding.
 
+```
+ovirt-iso-uploader -v -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+DEBUG: API Vendor(ovirt.org)	API Version(3.5.0)
+DEBUG: id=4f097f3b-bbb9-494e-b939-2ae9de6f0ea1 address=localhost.localdomain path=/var/lib/exports/iso
+Uploading, please wait...
+DEBUG: local NFS mount point is /tmp/tmppnAmkg
+DEBUG: NFS mount command (/bin/mount -t nfs -o rw,sync,soft localhost.localdomain:/var/lib/exports/iso /tmp/tmppnAmkg)
+DEBUG: /bin/mount -t nfs -o rw,sync,soft localhost.localdomain:/var/lib/exports/iso /tmp/tmppnAmkg
+DEBUG: _cmds(['/bin/mount', '-t', 'nfs', '-o', 'rw,sync,soft', 'localhost.localdomain:/var/lib/exports/iso', '/tmp/tmppnAmkg'])
+DEBUG: returncode(0)
+DEBUG: STDOUT()
+DEBUG: STDERR()
+INFO: Start uploading ubuntukylin-14.10-desktop-amd64.iso 
+DEBUG: Size of ubuntukylin-14.10-desktop-amd64.iso:	1375731712 bytes	1343488.0 1K-blocks	1312.0 MB
+DEBUG: Available space in /tmp/tmppnAmkg/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111:	13114540032 bytes	12807168.0 1K-blocks	12507.0 MB
+DEBUG: euid(0) egid(0)
+DEBUG: euid(0) egid(0)
+DEBUG: Renaming /tmp/tmppnAmkg/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/.ubuntukylin-14.10-desktop-amd64.iso to /tmp/tmppnAmkg/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso
+INFO: ubuntukylin-14.10-desktop-amd64.iso uploaded successfully
+DEBUG: /bin/umount -t nfs -f  /tmp/tmppnAmkg
+DEBUG: /bin/umount -t nfs -f  /tmp/tmppnAmkg
+DEBUG: _cmds(['/bin/umount', '-t', 'nfs', '-f', '/tmp/tmppnAmkg'])
+DEBUG: returncode(0)
+DEBUG: STDOUT()
+DEBUG: STDERR()
+```
+
 Options
 =======
 
