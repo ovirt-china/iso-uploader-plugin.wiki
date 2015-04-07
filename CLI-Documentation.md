@@ -78,6 +78,13 @@ DEBUG: STDOUT()
 DEBUG: STDERR()
 ```
 
+```
+ovirt-iso-uploader --quiet -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+Uploading, please wait...
+
+```
+
 Options
 =======
 
