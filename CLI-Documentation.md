@@ -82,6 +82,38 @@ DEBUG: STDERR()
 ovirt-iso-uploader --quiet -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
 Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
 Uploading, please wait...
+[root@localhost uploads]# rm /var/lib/exports/iso/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso 
+rm: remove regular file `/var/lib/exports/iso/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso'? yes
+[root@localhost uploads]# ovirt-iso-uploader -v --insecure -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+DEBUG: API Vendor(ovirt.org)	API Version(3.5.0)
+DEBUG: id=4f097f3b-bbb9-494e-b939-2ae9de6f0ea1 address=localhost.localdomain path=/var/lib/exports/iso
+Uploading, please wait...
+DEBUG: local NFS mount point is /tmp/tmpH0syJn
+DEBUG: NFS mount command (/bin/mount -t nfs -o rw,sync,soft localhost.localdomain:/var/lib/exports/iso /tmp/tmpH0syJn)
+DEBUG: /bin/mount -t nfs -o rw,sync,soft localhost.localdomain:/var/lib/exports/iso /tmp/tmpH0syJn
+DEBUG: _cmds(['/bin/mount', '-t', 'nfs', '-o', 'rw,sync,soft', 'localhost.localdomain:/var/lib/exports/iso', '/tmp/tmpH0syJn'])
+DEBUG: returncode(0)
+DEBUG: STDOUT()
+DEBUG: STDERR()
+INFO: Start uploading ubuntukylin-14.10-desktop-amd64.iso 
+DEBUG: Size of ubuntukylin-14.10-desktop-amd64.iso:	1375731712 bytes	1343488.0 1K-blocks	1312.0 MB
+DEBUG: Available space in /tmp/tmpH0syJn/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111:	13107200000 bytes	12800000.0 1K-blocks	12500.0 MB
+DEBUG: euid(0) egid(0)
+DEBUG: euid(0) egid(0)
+DEBUG: Renaming /tmp/tmpH0syJn/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/.ubuntukylin-14.10-desktop-amd64.iso to /tmp/tmpH0syJn/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso
+INFO: ubuntukylin-14.10-desktop-amd64.iso uploaded successfully
+DEBUG: /bin/umount -t nfs -f  /tmp/tmpH0syJn
+DEBUG: /bin/umount -t nfs -f  /tmp/tmpH0syJn
+DEBUG: _cmds(['/bin/umount', '-t', 'nfs', '-f', '/tmp/tmpH0syJn'])
+DEBUG: returncode(0)
+DEBUG: STDOUT()
+DEBUG: STDERR()
+```
+
+```
+ovirt-iso-uploader --quiet -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+Uploading, please wait...
 
 ```
 
