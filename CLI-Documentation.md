@@ -79,12 +79,7 @@ DEBUG: STDERR()
 ```
 
 ```
-ovirt-iso-uploader --quiet -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
-Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
-Uploading, please wait...
-[root@localhost uploads]# rm /var/lib/exports/iso/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso 
-rm: remove regular file `/var/lib/exports/iso/4f097f3b-bbb9-494e-b939-2ae9de6f0ea1/images/11111111-1111-1111-1111-111111111111/ubuntukylin-14.10-desktop-amd64.iso'? yes
-[root@localhost uploads]# ovirt-iso-uploader -v --insecure -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+ovirt-iso-uploader -v --insecure -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
 DEBUG: API Vendor(ovirt.org)	API Version(3.5.0)
 DEBUG: id=4f097f3b-bbb9-494e-b939-2ae9de6f0ea1 address=localhost.localdomain path=/var/lib/exports/iso
 Uploading, please wait...
