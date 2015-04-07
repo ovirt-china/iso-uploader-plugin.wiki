@@ -43,6 +43,14 @@ Upload
  The upload operation supports multiple files (separated by spaces) and wildcarding.
 
 ```
+ovirt-iso-uploader -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
+Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
+Uploading, please wait...
+INFO: Start uploading ubuntukylin-14.10-desktop-amd64.iso 
+INFO: ubuntukylin-14.10-desktop-amd64.iso uploaded successfully
+```
+
+```
 ovirt-iso-uploader -v -i ISO_DOMAIN upload ubuntukylin-14.10-desktop-amd64.iso 
 Please provide the REST API password for the admin@internal oVirt Engine user (CTRL+D to abort): 
 DEBUG: API Vendor(ovirt.org)	API Version(3.5.0)
